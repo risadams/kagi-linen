@@ -1,0 +1,11 @@
+:root {
+  --font-main:
+    -apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui,
+    helvetica neue, Adwaita Sans, Cantarell, Ubuntu, roboto, noto, helvetica,
+    arial, sans-serif;
+  --font-mono:
+    Menlo, Consolas, Monaco, Adwaita Mono, Liberation Mono, Lucida Console,
+    monospace;
+
+  --graphite: #35240bcb;
+}
